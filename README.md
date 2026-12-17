@@ -11,3 +11,5 @@
 - La integración sigue la estructura del proyecto (Retrofit + `ApiService` + modelo + listado en `HomeActivity`).
 - Compila correctamente con `assembleDebug`.
 - Probado en emulador con el backend en marcha.
+
+LAS CAPTURAS DE EVIDENCIA ESTAN EN EL ZIP DE ATENEA
